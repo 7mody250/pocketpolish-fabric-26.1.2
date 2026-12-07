@@ -21,14 +21,14 @@ public class PocketPolishClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
-            dispatcher.register(ClientCommandManager.literal("pocket")
-                .then(ClientCommandManager.literal("low")
+            dispatcher.register(ClientCommands.literal("pocket")
+                .then(ClientCommands.literal("low")
                     .executes(ctx -> applyPreset(ctx.getSource(), LOW, "low")))
-                .then(ClientCommandManager.literal("balanced")
+                .then(ClientCommands.literal("balanced")
                     .executes(ctx -> applyPreset(ctx.getSource(), BALANCED, "balanced")))
-                .then(ClientCommandManager.literal("restore")
+                .then(ClientCommands.literal("restore")
                     .executes(ctx -> restore(ctx.getSource())))
-                .then(ClientCommandManager.literal("status")
+                .then(ClientCommands.literal("status")
                     .executes(ctx -> status(ctx.getSource())))
                 .executes(ctx -> status(ctx.getSource()))));
     }
