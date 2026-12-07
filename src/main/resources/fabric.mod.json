@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "Pocket Polish",
   "description": "Original client-side mod for phones and low-power devices: one-command graphics presets with a safe restore.",
-  "authors": ["and$s.jailbreak project"],
+  "authors": ["7mody250"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
