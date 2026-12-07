@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketpolish",
+  "version": "${version}",
+  "name": "Pocket Polish",
+  "description": "Original client-side mod for phones and low-power devices: one-command graphics presets with a safe restore.",
+  "authors": ["and$s.jailbreak project"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.andsjailbreak.pocketpolish.PocketPolishClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
